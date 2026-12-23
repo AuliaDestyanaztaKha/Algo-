@@ -1,0 +1,2 @@
+Date : Menampilkan tanggal hari ini (hari, bulan, dan tahun) dalam bentuk angka. Data lain juga bisa menggunakan date seperti, untuk menghitung umur dari tanggal ulang tahun, atau melihat sudah berapa hari sejak customer memesan.
+DateAdd : Suatu proses menambah waktu ke sebuah tanggal dan hasilnya tanggal baru, datanya bisa macam-macam, seperti tanggal jatuh tempo pembayaran dan tanggal pengembalian buku
