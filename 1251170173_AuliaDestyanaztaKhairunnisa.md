@@ -62,9 +62,9 @@ Query ini digunakan untuk menampilkan tanggal hari ini. Nah, di dalam kurung `Da
 ###  code snipet 2
 **Menambah 7 hari ke sebuah tanggal (DateAdd)**
 
-''' sql 
+```sql 
 SELECT DataAdd("d", 7, #12/24/2026#);
-'''
+```
 
 Hasil: 31/12/2026
 
