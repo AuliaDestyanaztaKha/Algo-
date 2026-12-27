@@ -29,7 +29,8 @@ Method yang namanya berakhiran `Sync` membuat program menunggu sampai prosesnya 
 
 ## Example
 
-### Code Snippet 1: Menulis dan membaca file
+### Code Snippet 1
+**Menulis dan membaca file**
 
 ```dart
 import 'dart:io';
@@ -51,7 +52,8 @@ Halo, ini catatanku
 
 Program ini menulis teks ke file `catatan.txt`, lalu membacanya lagi dan menampilkannya. Kalau filenya belum ada, otomatis dibuat.
 
-### Code Snippet 2: Mengecek dan menghapus file
+### Code Snippet 2
+**Mengecek dan menghapus file**
 
 ```dart
 import 'dart:io';
@@ -76,7 +78,8 @@ false
 
 Setelah ditulis, filenya ada, jadi hasilnya `true`. Setelah dihapus dengan `deleteSync()`, hasilnya `false`.
 
-### Code Snippet 3: Menambah isi file dan membaca per baris
+### Code Snippet 3
+**Menambah isi file dan membaca per baris**
 
 ```dart
 import 'dart:io';
@@ -102,7 +105,8 @@ Telur
 
 `Telur` ditambahkan di bawah `Beras` karena memakai `FileMode.append`. Tanpa itu, `Beras` akan tertimpa. `\n` artinya pindah baris.
 
-### Code Snippet 4: Membaca file secara async
+### Code Snippet 4
+**Membaca file secara async**
 
 ```dart
 import 'dart:io';
@@ -125,7 +129,8 @@ Selamat belajar Dart
 
 `await` artinya tunggu sampai proses file selesai, baru lanjut ke baris berikutnya. Cara ini cocok untuk file besar, karena program tidak terblokir saat menunggu.
 
-### Code Snippet 5: Menangani error
+### Code Snippet 5
+**Mengatasi error**
 
 ```dart
 import 'dart:io';
