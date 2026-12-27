@@ -1,7 +1,7 @@
 ---
 date: 2026-12-26T22:54:00+07:00
 title: "MS Access Date and Other Functions"
-group: 
+group: 3C
 sorts: 1
 terms: "programing"
 owner: Aulia Destyanazta Khairunnisa
