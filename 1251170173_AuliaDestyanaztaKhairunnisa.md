@@ -1,11 +1,11 @@
 ---
 date: 2026-12-26T22:54:00+07:00
-title: "title"
+title: "MS Access Date and Other Functions"
 group: 
 sorts: 1
 terms: "programing"
 owner: Aulia Destyanazta Khairunnisa
-description: Penjelasan fungsi tanggal dan waktu di Microsoft Access, dari Date sampai Year
+description: Penjelasan fungsi tanggal dan fungsi lainnya di Microsoft Access, dari Date sampai IsNumeric
 ---
 
 ## General
@@ -71,33 +71,84 @@ Hasil: 31/12/2026
 **Penjelasan**
 
 Query ini digunakan untuk mencari tanggal 7 hari setelah 24 Desember 2026. Di sini `"d"` artinya yang ditambah adalah hari, `7` itu jumlah harinya, dan `#12/24/2026#` itu tanggal awalnya (urutannya bulan/hari/tahun).
+
 ###  code snipet 3
+**Menghitung jarak dua tanggal (DateDiff)**
+
+```sql
+SELECT DateDiff("d", #12/24/2026#, #12/31/2026#);
+```
+
+Hasil: 7
+
+**Penjelasan**
+
+Query ini digunakan untuk menghitung berapa hari dari 24 Desember sampai 31 Desember 2026. `"d"` artinya dihitung dalam hari. Tanggal awal ditulis duluan, baru tanggal akhir. Kalau urutannya dibalik, hasilnya jadi minus.
 
 ###  code snipet 4
+**Mengambil bulan dari tanggal (Month)**
+
+```sql
+SELECT Month(#12/24/2026#);
+```
+
+Hasil: 12
+
+**Penjelasan**
+
+Query ini digunakan untuk mengambil bulannya saja dari sebuah tanggal. Karena tanggalnya ada di bulan Desember, yang muncul adalah angka 12.
 
 ###  code snipet 5
+**Mengambil tahun dari tanggal (Year)**
+
+```sql
+SELECT Year(#12/24/2026#);
+```
+
+Hasil: 2026
+
+**Penjelasan**
+
+Query ini digunakan untuk mengambil tahunnya saja. Jadi hari dan bulannya diabaikan, yang muncul cuma 2026.
 
 ## Security and Privacy
 
-Contain of information about security and privacy
+- Tanggal lahir termasuk data pribadi, jadi tampilkan hanya kepada orang yang memang perlu.
+- `Date()`, `Time()`, dan `Now()` mengikuti jam komputer. Kalau jam komputer salah atau diubah, data yang tercatat ikut salah.
 
 ## Technical Summary
-Contain of information about tecnical things
 
+- Tanggal yang ditulis langsung dengan tanda `#` urutan bulan/hari/tahun, contohnya `#12/24/2026#`.
+- Access menyimpan tanggal dan waktu sebagai angka. Bagian bulat untuk tanggal dan desimal untuk waktu.
+- Nama hari, nama bulan, dan tampilan tanggal mengikuti pengaturan regional komputer.
 
 ## Spesifications
 
-Contain of information about technology spesification
+| Item | Keterangan |
+|---|---|
+| Aplikasi | Microsoft Access |
+| Versi | Access 2016, 2019, 2021, 2024, dan Microsoft 365 |
+| Sistem operasi | Windows |
+| Tempat dipakai | Query, form, report, dan VBA |
 
 ## Compability
 
-Contain of compability of subject to another technology, using table for this kind of informtion.
+| MS Access | MySQL | SQL Server |
+|---|---|---|
+| `Date()` | `CURDATE()` | `CAST(GETDATE() AS date)` |
+| `Now()` | `NOW()` | `GETDATE()` |
+| `DateAdd()` | `DATE_ADD()` | `DATEADD()` |
+| `DateDiff()` | `DATEDIFF()` (hanya hari) | `DATEDIFF()` |
+| `DatePart()` | `EXTRACT()` | `DATEPART()` |
+| `DateSerial()` | `MAKEDATE()` (cara pakai berbeda) | `DATEFROMPARTS()` |
+| `Format()` | `DATE_FORMAT()` | `FORMAT()` |
 
 ## Reference
 
-list of reference for documentation compilation, Use APA Style of citation
-- ref 1
-- ref 2
+- Microsoft. (n.d.). *Choose the right date function*. Microsoft Support. https://support.microsoft.com/en-us/access/choose-the-right-date-function
+- W3Schools. (n.d.). *MS Access functions*. https://www.w3schools.com/sql/sql_ref_msaccess.asp
+
+---
 
 
 
