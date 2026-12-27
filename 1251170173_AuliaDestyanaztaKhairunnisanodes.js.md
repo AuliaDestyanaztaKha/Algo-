@@ -1,10 +1,10 @@
 ---
 date: 2026-12-28T02:11:00+07:00
 title: "Node.js Server, Agent, and Request"
-group: "Node.js"
+group: 3C
 sorts: 1
 terms: "programing"
-owner: your name
+owner: Aulia Destyanazta Khairunnisa
 description: "Server (http, https, net, tls), Agent (http, https), dan Request (http) di Node.js"
 ---
 
