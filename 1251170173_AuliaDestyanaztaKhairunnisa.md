@@ -1,10 +1,10 @@
 ---
 date: 2026-12-28T09:06:00+07:00
 title: "Tailwind CSS v2: Functions and Directives"
-group: "Tailwind CSS"
+group: 3C
 sorts: 1
 terms: "programing"
-owner: your name
+owner: Aulia Destyanazta Khairunnisa
 description: "Penjelasan @tailwind, @apply, @layer, dan @screen di Tailwind CSS v2"
 ---
 
